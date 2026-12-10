@@ -10,7 +10,13 @@ public class main{
         System.out.print("Enter your age : ");
         int age=input.nextInt();
 
+        input.nextLine(); 
 
-        System.out.print("your name is : "+name+ "\nyour agee is : "+age);
+        System.out.print("Enter your addres : ");
+        String addres=input.nextLine();
+
+
+
+        System.out.print("your name is : "+name+ "\nyour agee is : "+age+ "\nyour addres is : "+addres);
     }
 }
