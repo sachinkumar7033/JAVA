@@ -11,6 +11,6 @@ public class main{
         int age=input.nextInt();
 
 
-        System.out.print("your name is : "+name+ "\nyour agee is : "+age);
+        System.out.print("your name is : "name+ "\nyour agee is : "+age);
     }
 }
