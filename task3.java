@@ -10,7 +10,7 @@ System.out.print("---RIGHT HALF PYRAMID-----\n");
 
 int i=1;
 
-while(i<=10){
+while(i<=5){
 
 int j=1;
 
