@@ -14,13 +14,14 @@ while(i<=5){
 
 int j=1;
 
-while(j<=i)
+while(j<=i){
 System.out.print(" * ");
 j++;
 }
+
 System.out.print("\n");
 i++;
 
 }
-
+}
 }
