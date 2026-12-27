@@ -13,10 +13,10 @@ public class prac {
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
     }
 }
-*/
 
 
 
+import java.awt.*;
 import javax.swing.*;
 
 public class prac {
@@ -38,6 +38,11 @@ public class prac {
         JCheckBox remember = new JCheckBox("Remember Me");
 
         JButton login = new JButton("Login");
+login.setBorder(
+    BorderFactory.createEtchedBorder()
+);
+
+panel.setBackground(Color.YELLOW);
 
         panel.add(label);
         panel.add(username);
@@ -57,7 +62,23 @@ public class prac {
 }
  
 
+*/
 
+import javax.swing.*;
+public class prac{
+public static void main(String[] args){
+String name=jOptionpane.showInputDialog("enter your name bro..");
+if (name !=null &&!name.trim().isEmpty()){
+JOptionpane.showMessageDialog(null,"welcome "+name);
+  } else {
+
+            JOptionPane.showMessageDialog(
+                null,
+                "Please enter your name!"
+            );
+        }
+    }
+}
 
 
 
