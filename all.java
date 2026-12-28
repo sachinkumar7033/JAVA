@@ -36,7 +36,6 @@ System.out.print("area of trinaglee is : "+p);
 }
 }
 
-*/
 
 import java.util.Scanner;
 public class all{
@@ -56,6 +55,37 @@ double t = input.nextDouble();
 System.out.print("simple intrest is : "+ans);
 }
 }
+
+*/
+ 
+
+import java.util.Scanner;
+public class all{
+public static void main(String[] args){
+
+Scanner input=new Scanner(System.in);
+
+System.out.print("Enter a no : ");
+int num=input.nextInt();
+
+if (num==0){
+System.out.print("The no u entered is ZERO");
+}
+if(num>0){
+System.out.print("The no u entered is POSITIVE NO");
+}
+if(num<0){
+System.out.print("The no u entered is NEGATIVE NO");
+}
+
+}
+}
+
+
+
+
+
+
 
 
 
